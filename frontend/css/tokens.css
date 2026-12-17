@@ -1,0 +1,80 @@
+/* Hallmark · Almanac tokens · generated for Aero showcase redesign */
+:root {
+  /* Paper & Ink (Almanac · hue 245) */
+  --color-paper: oklch(84% 0.012 245);
+  --color-paper-2: oklch(81% 0.012 245);
+  --color-paper-3: oklch(77% 0.012 245);
+  --color-sheet: oklch(93.5% 0.008 245);
+
+  --color-ink: oklch(16% 0.020 245);
+  --color-ink-2: oklch(24% 0.018 245);
+  --color-muted: oklch(38% 0.016 245);
+
+  --color-rule: oklch(73% 0.013 240);
+  --color-rule-2: oklch(32% 0.018 240);
+
+  /* Accent (Chromatic Magenta · hue 350) */
+  --color-accent: oklch(45% 0.180 350);
+  --color-accent-2: oklch(37% 0.160 350);
+  --color-accent-ink: oklch(97% 0.006 245);
+  --color-focus: oklch(46% 0.190 350);
+
+  /* Typography */
+  --font-display: "Hanken Grotesk", "Noto Sans TC", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Newsreader", "Noto Serif TC", "Noto Sans TC", ui-serif, Georgia, serif;
+  --font-ui: "Hanken Grotesk", "Noto Sans TC", ui-sans-serif, system-ui, sans-serif;
+  --font-outlier: "IBM Plex Mono", ui-monospace, monospace;
+
+  /* Type Scale (1.25 ratio from 16px body, clamped for 375–1440) */
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lead: clamp(1.125rem, 1.4vw, 1.3125rem);
+  --text-title: clamp(1.25rem, 1.8vw, 1.5625rem);
+  --text-section: clamp(2.25rem, 3.6vw, 3.25rem);
+  --text-display-s: clamp(2.5rem, 4.2vw, 3.75rem);
+  --text-display: clamp(2.75rem, 5.2vw, 4.5rem);
+
+  --tracking-display: -0.02em;
+  --display-weight: 600;
+
+  /* Spacing Scale */
+  --space-3xs: 2px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-2xl: 64px;
+  --space-3xl: 96px;
+  --space-4xl: 144px;
+
+  --section-gap-s: 80px;
+  --section-gap: 120px;
+  --section-gap-l: 144px;
+
+  /* Layout */
+  --container: 1440px;
+  --gutter: clamp(16px, 4.5vw, 64px);
+  --gap-columns: clamp(16px, 2.2vw, 32px);
+
+  /* Surfaces & Rules */
+  --radius-card: 0px;
+  --radius-pill: 2px;
+  --rule-hair: 1px;
+  --rule-bar: 2px;
+  --shadow-card: none;
+
+  /* Z-index layers */
+  --z-base: 1;
+  --z-raised: 10;
+  --z-sticky: 200;
+  --z-sticky-nav: 300;
+
+  /* Motion */
+  --dur-micro: 120ms;
+  --dur-short: 220ms;
+  --dur-long: 420ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+}
